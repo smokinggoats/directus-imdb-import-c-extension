@@ -1,0 +1,11 @@
+{
+  "name": "IMDB Import",
+  "description": "",
+  "version": "1.0",
+  "manifest_version": 3,
+  "permissions": ["activeTab", "tabs"],
+  "action": {
+    "default_popup": "index.html",
+    "default_icon": "icon.png"
+  }
+}
